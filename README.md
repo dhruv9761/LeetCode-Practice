@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 ## Sliding Window
@@ -68,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
