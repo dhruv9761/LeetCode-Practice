@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0099-recover-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0860-lemonade-change) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/dhruv9761/LeetCode-Practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0125-valid-palindrome) |
+| [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0455-assign-cookies) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/dhruv9761/LeetCode-Practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## String
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 ## Math
 |  |
 | ------- |
@@ -131,4 +135,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0231-power-of-two) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
