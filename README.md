@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 ## Hash Table
 |  |
 | ------- |
