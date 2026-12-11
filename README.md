@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0704-binary-search](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0704-binary-search) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0455-assign-cookies) |
+| [0704-binary-search](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0860-lemonade-change) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
