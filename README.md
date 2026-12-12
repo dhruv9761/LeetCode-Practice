@@ -146,12 +146,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [1486-xor-operation-in-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/1486-xor-operation-in-an-array) |
 ## Math
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
+| [1486-xor-operation-in-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
 | ------- |
