@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0113-path-sum-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0113-path-sum-ii) |
 ## DP on Trees
 |  |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0242-valid-anagram) |
 ## Sorting
@@ -191,4 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0069-sqrtx) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
