@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0049-group-anagrams](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0202-happy-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0242-valid-anagram) |
@@ -133,11 +135,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
