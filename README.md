@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
@@ -220,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
