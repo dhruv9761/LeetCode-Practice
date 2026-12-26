@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
+| [0338-counting-bits](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0338-counting-bits) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Hash Table
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0338-counting-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/1486-xor-operation-in-an-array) |
 ## Math
 |  |
