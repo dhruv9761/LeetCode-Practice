@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0860-lemonade-change) |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/dhruv9761/LeetCode-Practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0455-assign-cookies) |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/dhruv9761/LeetCode-Practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Quicksort
 |  |
@@ -234,4 +237,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0048-rotate-image) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhruv9761/LeetCode-Practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
